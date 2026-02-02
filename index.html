@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <title>Новогодишни подаръци</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>✨ Добре дошли! Подготвила съм за вас една чудесна оферта! 🎁 Изберете своя уникален подарък, направете скрийншот и го използвайте! Това е прекрасен начин да зарадвате себе си и да внесете малко настроение в ежедневието. Натиснете бутона и отворете своята изненада сега! 🎉✨</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Подарък 1</button>
+    <button class="gift-button" onclick="openGift(2)">Подарък 2</button>
+    <button class="gift-button" onclick="openGift(3)">Подарък 3</button>
+    <button class="gift-button" onclick="openGift(4)">Подарък 4</button>
+    <button class="gift-button" onclick="openGift(5)">Подарък 5</button>
+    <button class="gift-button" onclick="openGift(6)">Подарък 6</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+<script>
+const gifts = {
+  1: "Получавате ексклузивен подарък — възможност да инвестирате заедно с мен и да получите двойна печалба! Това е моят специален жест към вас! ✨",
+  2: "Открийте уникален подарък — възможност да инвестирате без комисиона! Тази изненада прави вашата инвестиция още по-изгодна! 💎",
+  3: "Имате шанс да използвате подаръка и да вложите средства с 10% отстъпка върху депозита! Тази изненада ще ви помогне да увеличите капитала си! 🚀",
+  4: "Позволете си лукса на стратегията „Милионер“ — шанс да започнете с минимален депозит и да достигнете максимална печалба! Вашият успех е мой приоритет! 🥇",
+  5: "Вие избирате сумата за инвестиция, а само след 2 часа получавате не само печалба, но и случаен бонус между +100 и +200 долара! 💰",
+  6: "Ако поканите приятел, получавате сделка без комисиона, а вашият приятел — допълнителен бонус от +20% върху своята печалба! Споделете успеха и печелете заедно! 🤝"
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+</body>
+</html>
